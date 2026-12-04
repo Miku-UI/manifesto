@@ -14,6 +14,7 @@
   <project path="hardware/google/pixel" name="android_hardware_google_pixel" remote="lineage" revision="lineage-24.0" />
   <project path="hardware/qcom-caf/bootctrl" name="android_hardware_qcom_bootctrl" remote="lineage" revision="lineage-23.2-caf" />
   <project path="hardware/qcom-caf/bt" name="android_hardware_qcom_bt"  remote="lineage" revision="lineage-23.2-caf" />
+  <project path="hardware/qcom-caf/thermal-legacy-um" name="android_hardware_qcom_thermal" remote="lineage" revision="lineage-24.0-legacy-um" />
 
   <!-- Telephony -->
   <project path="vendor/codeaurora/telephony" name="android_vendor_codeaurora_telephony" remote="lineage" />
