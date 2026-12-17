@@ -1,8 +1,8 @@
-[**中国語**](https://github.com/Miku-UI/manifesto/blob/Cinderella/READMECN.md)
+[**中国語**](https://github.com/Miku-UI/manifesto/blob/Cinderella_v2/READMECN.md)
 
-# Miku UI Cinderella
+# Miku UI Cinderella V2
 
-![MikuUI](https://github.com/Miku-UI/manifesto/raw/Cinderella/img/MikuUI.webp)
+![MikuUI](https://github.com/Miku-UI/manifesto/raw/Cinderella_v2/img/MikuUI.webp)
 
 Miku UI は AOSP ベースのプロジェクトです。パフォーマンス面にフォーカスしているのが特徴です ... 
 
@@ -19,7 +19,7 @@ Miku UI は AOSP ベースのプロジェクトです。パフォーマンス面
 
 
 ```shell
-repo init -u https://github.com/Miku-UI/manifesto -b Cinderella --git-lfs
+repo init -u https://github.com/Miku-UI/manifesto -b Cinderella_v2 --git-lfs
 ```
 
 
