@@ -2,7 +2,7 @@
 <manifest>
 
   <remote  name="miku"
-	   revision="Cinderella"
+	   revision="Cinderella_v2"
 	   fetch="https://github.com/Miku-UI"
 	   review="https://android-review.googlesource.com/" />
 	
@@ -39,24 +39,24 @@
 
   <!-- CAF -->
   <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" name="platform_vendor_qcom_opensource_data-ipa-cfg-mgr-legacy-um" remote="miku" revision="Vampire" />
-  <project path="vendor/qcom/opensource/dataservices" name="platform_vendor_qcom_opensource_dataservices" remote="miku" />
-  <project path="vendor/qcom/opensource/commonsys/display" name="platform_vendor_qcom_opensource_display-commonsys" remote="miku" />
-  <project path="vendor/qcom/opensource/commonsys-intf/display" name="platform_vendor_qcom_opensource_display-commonsys-intf" remote="miku" />
-  <project path="vendor/qcom/opensource/display" name="platform_vendor_qcom_opensource_display" remote="miku" />
+  <project path="vendor/qcom/opensource/dataservices" name="platform_vendor_qcom_opensource_dataservices" remote="miku" revision="Cinderella" />
+  <project path="vendor/qcom/opensource/commonsys/display" name="platform_vendor_qcom_opensource_display-commonsys" remote="miku" revision="Cinderella" />
+  <project path="vendor/qcom/opensource/commonsys-intf/display" name="platform_vendor_qcom_opensource_display-commonsys-intf" remote="miku" revision="Cinderella" />
+  <project path="vendor/qcom/opensource/display" name="platform_vendor_qcom_opensource_display" remote="miku" revision="Cinderella" />
   <project path="vendor/qcom/opensource/interfaces" name="platform_vendor_qcom_opensource_interfaces" remote="miku" revision="Udon" />
-  <project path="vendor/qcom/opensource/power" name="platform_vendor_qcom_opensource_power" remote="miku" />
+  <project path="vendor/qcom/opensource/power" name="platform_vendor_qcom_opensource_power" remote="miku" revision="Cinderella" />
   <project path="vendor/qcom/opensource/vibrator" name="platform_vendor_qcom_opensource_vibrator" remote="miku" />
 
   <!-- Device -->
   <project path="device/generic/common" name="platform_device_generic_common" remote="miku" />
   <project path="device/qcom/perf" name="platform_device_qcom_perf" remote="miku" revision="Blooming" />
-  <project path="device/qcom/sepolicy" name="platform_device_qcom_sepolicy" remote="miku" />
-  <project path="device/qcom/sepolicy-legacy-um" name="platform_device_qcom_sepolicy-legacy-um" remote="miku" />
-  <project path="device/qcom/sepolicy_vndr-legacy-um" name="platform_device_qcom_sepolicy_vndr-legacy-um" remote="miku" />
-  <project path="device/qcom/sepolicy_vndr/sm8450" name="platform_device_qcom_sepolicy_vndr_sm8450" remote="miku" />
-  <project path="device/qcom/sepolicy_vndr/sm8550" name="platform_device_qcom_sepolicy_vndr_sm8550" remote="miku" />
-  <project path="device/miku/sepolicy" name="platform_device_miku_sepolicy" remote="miku" />
-  <project path="vendor/qcom/perf" name="platform_vendor_qcom_perf" remote="miku" />
+  <project path="device/qcom/sepolicy" name="platform_device_qcom_sepolicy" remote="miku" revision="Cinderella" />
+  <project path="device/qcom/sepolicy-legacy-um" name="platform_device_qcom_sepolicy-legacy-um" remote="miku" revision="Cinderella" />
+  <project path="device/qcom/sepolicy_vndr-legacy-um" name="platform_device_qcom_sepolicy_vndr-legacy-um" remote="miku" revision="Cinderella" />
+  <project path="device/qcom/sepolicy_vndr/sm8450" name="platform_device_qcom_sepolicy_vndr_sm8450" remote="miku" revision="Cinderella" />
+  <project path="device/qcom/sepolicy_vndr/sm8550" name="platform_device_qcom_sepolicy_vndr_sm8550" remote="miku" revision="Cinderella" />
+  <project path="device/miku/sepolicy" name="platform_device_miku_sepolicy" remote="miku" revision="Cinderella" />
+  <project path="vendor/qcom/perf" name="platform_vendor_qcom_perf" remote="miku" revision="Cinderella" />
 
   <!-- External -->
   <project path="external/dng_sdk" name="platform_external_dng_sdk" remote="miku" />
@@ -110,8 +110,8 @@
 
   <!-- General -->
   <project path="vendor/miku" name="platform_vendor_miku" remote="miku" />
-  <project path="vendor/patchset" name="platform_vendor_patchset" remote="miku" />
-  <project path="vendor/settings" name="platform_vendor_settings" remote="miku" />
+  <project path="vendor/patchset" name="platform_vendor_patchset" remote="miku" revision="Cinderella" />
+  <project path="vendor/settings" name="platform_vendor_settings" remote="miku" revision="Cinderella" />
 
   <!-- HALS -->
   <project path="hardware/qcom-caf/msm8998/audio" name="platform_hardware_qcom-caf_msm8998_audio" groups="qcom,qcom_audio,pdk-qcom" remote="miku" revision="Blooming" />
@@ -154,12 +154,12 @@
   <project path="kernel/configs" name="platform_kernel_configs" remote="miku" />
 
   <!-- Miku Settings -->
-  <project path="vendor/MikuSettings" name="platform_vendor_MikuSettings" remote="miku" />
+  <project path="vendor/MikuSettings" name="platform_vendor_MikuSettings" remote="miku" revision="Cinderella" />
 
   <!-- Packages -->
   <project path="packages/apps/Launcher3" name="platform_packages_apps_Launcher3" remote="miku" />
   <project path="packages/apps/MikuHome" name="platform_packages_apps_MikuHome" remote="miku" />
-  <project path="packages/apps/MikuSettings" name="platform_packages_apps_MikuSettings" remote="miku" />
+  <project path="packages/apps/MikuSettings" name="platform_packages_apps_MikuSettings" remote="miku" revision="Cinderella" />
   <project path="packages/apps/MikuSystemUI" name="platform_packages_apps_MikuSystemUI" remote="miku" />
   <project path="packages/apps/MikuUILyricsStubDummy" name="platform_packages_apps_MikuUILyricsStubDummy" remote="miku" revision="master" />
   <project path="packages/apps/MikuUIMusicCenter" name="platform_packages_apps_MikuUIMusicCenter" remote="miku" revision="master" clone-depth="1" />
