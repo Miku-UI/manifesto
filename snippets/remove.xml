@@ -8,6 +8,7 @@
   <remove-project name="platform/bionic" />
 
   <!-- Bootable -->
+  <remove-project name="platform/bootable/deprecated-ota" />
   <remove-project name="platform/bootable/recovery" />
 
   <!-- Build -->

@@ -5,6 +5,9 @@
           fetch="https://github.com/LineageOS"
           revision="lineage-23.2" />
 
+  <!-- Bootable -->
+  <project path="bootable/deprecated-ota" name="android_bootable_deprecated-ota" remote="lineage" revision="f5575e2bc04616a9496bb90b384e9c38831bd044" upstream="refs/changes/42/517842/1" />
+
   <!-- External -->
   <project path="external/json-c" name="android_external_json-c" remote="lineage" />
   <project path="external/chromium-webview" name="platform/external/chromium-webview" groups="pdk" clone-depth="1" remote="aosp" />
