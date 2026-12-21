@@ -51,7 +51,7 @@
   <project path="device/generic/common" name="platform_device_generic_common" remote="miku" />
   <project path="device/qcom/perf" name="platform_device_qcom_perf" remote="miku" revision="Blooming" />
   <project path="device/qcom/sepolicy" name="platform_device_qcom_sepolicy" remote="miku" revision="Cinderella" />
-  <project path="device/qcom/sepolicy-legacy-um" name="platform_device_qcom_sepolicy-legacy-um" remote="miku" revision="Cinderella" />
+  <project path="device/qcom/sepolicy-legacy-um" name="platform_device_qcom_sepolicy-legacy-um" remote="miku" revision="Cinderella_v2" />
   <project path="device/qcom/sepolicy_vndr-legacy-um" name="platform_device_qcom_sepolicy_vndr-legacy-um" remote="miku" revision="Cinderella" />
   <project path="device/qcom/sepolicy_vndr/sm8450" name="platform_device_qcom_sepolicy_vndr_sm8450" remote="miku" revision="Cinderella" />
   <project path="device/qcom/sepolicy_vndr/sm8550" name="platform_device_qcom_sepolicy_vndr_sm8550" remote="miku" revision="Cinderella" />
