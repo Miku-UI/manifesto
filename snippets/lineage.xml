@@ -24,7 +24,7 @@
   <project path="vendor/qcom/opensource/commonsys-intf/audio" name="android_vendor_qcom_opensource_audio-commonsys-intf" groups="qcom,qssi" remote="lineage" />
   <project path="vendor/qcom/opensource/commonsys/fm" name="android_vendor_qcom_opensource_fm-commonsys" groups="qcom,qssi" remote="lineage" />
   <project path="vendor/qcom/opensource/core-utils-sys" name="android_vendor_qcom_opensource_core-utils-sys" groups="qcom,qssi" remote="lineage" revision="lineage-24.0" />
-  <project path="vendor/qcom/opensource/core-utils-vendor" name="android_vendor_qcom_opensource_core-utils-vendor" groups="qcom,qssi" remote="lineage" revision="2b1fe4752f0866842d708df40ce62058675cc08c" upstream="refs/changes/96/518496/1" />
+  <project path="vendor/qcom/opensource/core-utils-vendor" name="android_vendor_qcom_opensource_core-utils-vendor" groups="qcom,qssi" remote="lineage" revision="2a98d2c2831cd702d6e996a8caa13e91325c1311" upstream="refs/changes/25/520325/1" />
   <project path="vendor/qcom/opensource/healthd-ext" name="android_vendor_qcom_opensource_healthd-ext" groups="qcom,lanai-vendor" remote="lineage" />
   <project path="vendor/qcom/opensource/libfmjni" name="android_vendor_qcom_opensource_libfmjni" groups="qcom" remote="lineage" />
   <project path="vendor/qcom/opensource/libqspa" name="android_vendor_qcom_opensource_libqspa" groups="qcom,k2c-le" remote="lineage" revision="lineage-24.0" />
@@ -36,7 +36,7 @@
   <project path="packages/apps/Aperture" name="android_packages_apps_Aperture" remote="lineage" />
   <project path="packages/apps/AudioFX" name="android_packages_apps_AudioFX" remote="lineage" />
   <project path="packages/apps/EuiccPolicy" name="android_packages_apps_EuiccPolicy" remote="lineage" revision="lineage-24.0" />
-  <project path="packages/resources/devicesettings" name="android_packages_resources_devicesettings" remote="lineage" revision="49d49f2eb3733f0ae65006bdae142d46d076052a" upstream="refs/changes/68/518668/1" />
+  <project path="packages/resources/devicesettings" name="android_packages_resources_devicesettings" remote="lineage" revision="b2733fc6361fa29c3197f415c976556bf94bd82c" upstream="refs/changes/12/520512/1" />
   
   <!-- Prebuilts -->
   <project path="prebuilts/extract-tools" name="android_prebuilts_extract-tools" remote="lineage" clone-depth="1" />
